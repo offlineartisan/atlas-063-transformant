@@ -1,10 +1,16 @@
 # atlas-063-transformant
 
-Multichannel formant filter crushed with distortion/bitcrush
+**Vowel crusher** · Push a sound through comb and vowel filters.
+
+![Atlas 063 Vowel crusher CLAP editor with Vowel, Throat, Grind and Bits controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [igorski/transformant](https://github.com/igorski/transformant) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Multichannel formant filter crushed with distortion/bitcrush
 
 ## Download (Linux & macOS CLAP)
 
